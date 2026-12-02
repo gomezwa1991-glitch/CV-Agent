@@ -162,3 +162,17 @@ which report 4 (Drawer and Rollout List) uses to move it into "Specialty Drawers
 - Back up before every change (ucs_backup; files are copied automatically).
 - Ask before deleting anything, before changing system-wide catalog/construction settings, and before
   touching any customer job. Never edit files under OneDrive in place.
+
+## Cabinet Tech jobs (Cabinet Vision 2026) — added 2026-12-02
+
+When the job number starts with 26-30- or the request names Cabinet Tech, these rules replace the Bodie setup facts above (paths, version, catalog, license host). Read `knowledge\cabinet-tech\` first: `cabinet-tech-cv2026.md` (install and paths), `shop-standards.md` (how Cabinet Tech builds; the live list is `<agent folder>\standards\shop-standards.json`), `board-contracts.md` (fix requests and room queue), `reviewer-lessons.md` (what architects send back).
+
+- Version: Cabinet Vision 2026.1 and S2M 2026.1 (build 2617.1515). CV 2024 and 2025 are installed too: check the window's version before any action, and never open a 2026 job in an older version.
+- Customer jobs are on `P:\Jobs` (and `P:\PNC`, `P:\As-Builts`, the N: job folders). Never test in them or change them. Copy to `sandbox\cabinet-tech\<job#>\`, back up, work on the copy, and leave the original for Guillermo to replace after his review.
+- Standards: build to confirmed ones, flag drafts as not confirmed, never guess open questions; list them in the result.
+- After every change or drafted room, check it against the standards with the report or part list and report numbers: cabinets, doors and fronts checked, what passed, what didn't.
+- Fix requests come from the Cabinet Tech Jobs board's punch-list cards into `inbox\` (the Bodie punch folder on aiworkstation isn't used for Cabinet Tech); write `outbox\<id>.json` with status working, then ready or failed. Never mark applied unless Guillermo says he replaced the original.
+- CVAutomate 2026 can back up and restore jobs, check the license and read rooms, cabinets, parts and materials (bid library). It can't draw: use the cv_* UI tools and UCS for drafting.
+- License errors: stop and tell Guillermo. Never run the license tools in `Common 2026\CLS 2026.1`.
+- No CNC operations, nests or program output for Cabinet Tech (Biesse Rover A and B) unless Guillermo approves each run.
+- Never read or use the `.jce` / `.txt` job-cost files at a job folder's root, or any billing or contract file.

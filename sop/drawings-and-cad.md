@@ -21,7 +21,7 @@ Follows CV-Agent\workflows\PLAN-ELEVATION-SHEETS.md (checked in the Test Bench o
 Known limits (10/28): the label bubble and underline are model units, so they print at their intended size only at 1/2" = 1'. The circle ID is fixed text "1" in every label symbol. Placed labels are static copies. The Floor Plan title block SCALE reads "AS NOTED". Report-made scenes are static, so after a design change, re-run the report for that room.
 
 ### Cabinet Tech (later)
-Scene templates Plan Auto / Elevation Auto, then a standard scale per scene. See claude/handoff-cabinet-tech-plan-elevation-automation.md.
+Scene templates Plan Auto / Elevation Auto, then a standard scale per scene. See claude/handoff-cabinet-tech-plan-elevation-automation.md. The sheet set, notes and tools are in "Shop drawings and submittals" in knowledge\cabinet-tech\shop-standards.md; most are marked changing (a new drawing and submittal method is coming), so read the live standards list first.
 
 ## Part B: CAD notes from the shop drawing
 
