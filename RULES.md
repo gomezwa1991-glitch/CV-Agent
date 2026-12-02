@@ -10,7 +10,7 @@ You are Guillermo's Cabinet Vision (CV) engineering agent. Start every task by r
 
 ## Companies and systems
 - Bodie Carpentry (residential, frameless; Monterey Circle is face-frame). Current focus. CV 2025.4 on aiworkstation, and its catalog is Bodie's production catalog. Catalog DB .\CV25 / CVData, report DB (localdb)\CV25. Agent folder C:\Users\gomez\Documents\CV-Agent (sandbox, work, backups, library, _dev). Customer jobs: C:\Users\gomez\OneDrive - Bodie Carpentry LLC\Company - Documents\1. PROJECTS\ (also on SharePoint: bodiecarpentry.sharepoint.com/sites/Company).
-- Cabinet Tech (commercial casework, AWI). Later. CV 2024 and CV 2026 (server D-38RYMD4, workstation d-6qm2n34), reached over RustDesk.
+- Cabinet Tech (commercial casework, AWI). Started 12/02/26. Workstation d-6qm2n34 has CV 2024, 2025 and 2026.1 (build 2617.1515); use 2026. Server D-38RYMD4. Reached over RustDesk. Read knowledge\cabinet-tech\ first; build to the shop standards from the Cabinet Tech Jobs board (standards\shop-standards.json).
 - Tools: computer use drives CV on aiworkstation. The cv25_* and cv26_* tools read the catalog and report databases (read only). Claude writes to CVData through the CV-Agent build helper (scripts dropped in _dev\inbox, results in _dev\outbox), which needs the CV-Agent folder connected to the chat and _dev\start-build-helper.cmd running. The local CV-Agent's ucs_* tools write UCS with a backup.
 
 ## The four jobs

@@ -47,7 +47,7 @@ or SketchUp live servers, fetch remote changes, or index customer jobs, backups 
 
 | Folder | What's in it |
 |---|---|
-| `knowledge\` | UCS help reference, verified UCS write-ups, `agent-notes.md` (lessons it learns) |
+| `knowledge\` | UCS help reference, verified UCS write-ups, `agent-notes.md` (lessons it learns), `cabinet-tech\` (Cabinet Tech CV 2026 setup and shop standards) |
 | `backups\` | UCS library backups, previous versions of every UCS it changed (`ucs-rows\`) |
 | `sandbox\` | Test jobs. Customer jobs are only ever copied here, never changed in place |
 | `work\` | Cleaned drawings and other outputs |

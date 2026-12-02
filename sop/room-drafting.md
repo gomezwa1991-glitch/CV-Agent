@@ -56,5 +56,5 @@ Save the job.
 - Write the handoff: what was drafted, the hard elevation list (cabinet, what's left, drawing page), the conflicts and the values used.
 - Guillermo finishes the hard elevations and approves the rooms. Only then go to SOP 4.
 
-## Cabinet Tech (later)
-Commercial catalog and AWI standards. Write its defaults here when that work starts.
+## Cabinet Tech
+Commercial catalog and AWI standards, in CV 2026 on d-6qm2n34. The defaults are the shop standards: knowledge\cabinet-tech\shop-standards.md, and the live list in standards\shop-standards.json. Build to confirmed ones, list drafts as "not confirmed yet", never guess open questions. Rooms come from the board's Start in CV queue (knowledge\cabinet-tech\board-contracts.md, section 3). Before the handoff, check the room against knowledge\cabinet-tech\reviewer-lessons.md.

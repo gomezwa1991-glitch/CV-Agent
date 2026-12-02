@@ -56,4 +56,4 @@ Read the error text and the parts found, fix, reinstall, retest. Up to 5 rounds.
 - Tell Guillermo: UCS id and name, whether it's on or off, what it does, and the test result.
 
 ## Cabinet Tech (later)
-Different catalog and CV version. Before porting a Bodie UCS, compare it with cv25_compare_ucs and check that its part names and materials exist there. On aiworkstation the CV 2026 catalog can't be read until Guillermo runs "Grant CV 2026 read access.cmd" in Documents\CV-Agent once (CV closed).
+Different catalog and CV version. Before porting a Bodie UCS, compare it with cv25_compare_ucs and check that its part names and materials exist there. On aiworkstation the CV 2026 catalog can't be read until Guillermo runs "Grant CV 2026 read access.cmd" in Documents\CV-Agent once (CV closed). Cabinet Tech's own CV 2026.1 is on d-6qm2n34 (knowledge\cabinet-tech\cabinet-tech-cv2026.md): UCS:JS runs on ClearScript V8 there, so re-test any UCS on 2026 before calling it verified.
